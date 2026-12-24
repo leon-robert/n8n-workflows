@@ -41,7 +41,3 @@ Every workflow folder holds the same files:
 <h3>Security</h3>
 
 No credentials, API keys, or tokens are stored in this repository. Every workflow references sensitive values through environment variables, never hardcoded. Workflows derived from client work are generalized. Company-specific details and some nodes are changed to protect confidentiality.
-
-<h3>Get in touch</h3>
-
-[your website] · [your email] · [your LinkedIn]
